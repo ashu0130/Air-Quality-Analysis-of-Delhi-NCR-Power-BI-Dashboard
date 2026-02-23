@@ -56,6 +56,10 @@ Star schema approach was used:
 - Data Modeling
 - Data Visualization
 
+## 📊 Dashboard Preview
+- ![Dashboard 1](AQIOverviewDashboard.png)
+- ![Dashboard 2](AQIDetailedAnalysis.png)
+
 ## 👨‍💻 Author
 Ashutosh Singh
 Aspiring Data Analyst
